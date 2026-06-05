@@ -1,0 +1,6 @@
+{
+  "name": "MindSpace ID",
+  "description": "Platform edukasi psikologi terpercaya untuk kesehatan mental remaja dan dewasa muda di Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

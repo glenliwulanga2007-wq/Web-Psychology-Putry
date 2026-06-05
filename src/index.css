@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-sage-green: #7C9E8F;
+  --color-sage-light: #A8C5B5;
+  --color-sage-dark: #5A7A6A;
+  --color-soft-blue: #89A8C2;
+  --color-blue-light: #B8D4E8;
+  --color-lavender: #B8A9D4;
+  --color-lavender-light: #D4CCE8;
+  --color-broken-white: #F8F6F1;
+  --color-cream: #EDE8DF;
+  --color-text-dark: #2D3436;
+  --color-text-medium: #636E72;
+  --color-text-light: #B2BEC3;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-broken-white);
+    color: var(--color-text-dark);
+    font-family: var(--font-sans);
+  }
+}
+
+/* Custom fade animation */
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mesh Gradient Keyframe animation */
+@keyframes mesh {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.mesh-gradient {
+  background: linear-gradient(135deg, #7C9E8F 0%, #89A8C2 50%, #B8A9D4 100%);
+  background-size: 200% 200%;
+  animation: mesh 12s ease infinite;
+}
+
